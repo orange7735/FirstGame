@@ -1,0 +1,36 @@
+# 统一换行符，避免 Windows/Mac 协作时整文件 diff
+* text=auto
+
+# 代码
+*.cs    text diff=csharp
+*.shader text
+*.cginc text
+*.hlsl  text
+*.json  text
+*.xml   text
+*.md    text
+
+# Unity/Tuanjie 文本资源
+*.unity   text
+*.scene   text
+*.prefab  text
+*.asset   text
+*.mat     text
+*.anim    text
+*.controller text
+*.meta    text
+
+# 二进制资源
+*.fbx    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.psd    binary
+*.tga    binary
+*.wav    binary
+*.mp3    binary
+*.ogg    binary
+*.dll    binary
+*.so     binary
+*.a      binary
+*.zip    binary
